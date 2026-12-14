@@ -48,7 +48,7 @@ Zero installation, zero dependencies — just open the file in your browser.
 
 ## 🚀 How to Use
 
-1. Download this repository and open **`Ant-Colony-Simulator.html`** in your browser.
+1. Download this repository and open **`index.html`** in your browser.
 2. Pick a tool from the **🖌 Tools** tab:
    - **🍃 Food** — tap anywhere to drop a food pile.
    - **🧱 Wall** — drag to draw obstacles.
